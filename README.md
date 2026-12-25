@@ -1,5 +1,7 @@
 # Global solutions of stochastic reaction-diffusion systems with triangular structure and species-dependent transport noise
 
+Zenodo: [doi:10.5281/zenodo.24203978](https://doi.org/10.5281/zenodo.24203978) (all versions).
+
 Yitzchak Shmalo
 
 The paper (`main.tex`, `main.pdf`) treats Problem 7 of A. Agresti and M. Veraar, *Nonlinear SPDEs and maximal regularity: an extended survey*, NoDEA 32 (2025), article 123 (arXiv:2501.18561): global well-posedness of the reaction-diffusion system (8.14) of the survey with transport noise, when the reactions are quasi-positive, of polynomial growth, satisfy mass control and a triangular condition.
